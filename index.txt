@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Zomato-style Banner</title>
+<style>
+  :root{
+    --zomato-red: #e23744;  /* primary */
+    --zomato-dark: #1c1c1c; /* text on light */
+    --text-on-red: #ffffff; /* text on red */
+  }
+
+  /* Reset-ish */
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color: var(--zomato-dark); }
+
+  /* Banner wrapper */
+  .z-banner {
+    position: relative;
+    min-height: 46vh;              /* responsive height */
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 64px 16px;
+    overflow: hidden;
+    color: var(--text-on-red);
+    background:
+      radial-gradient(1200px 600px at 80% -20%, rgba(255,255,255,.18), rgba(255,255,255,0) 60%),
+      radial-gradient(800px 400px at 15% 120%, rgba(0,0,0,.20), rgba(0,0,0,0) 60%),
+ 
